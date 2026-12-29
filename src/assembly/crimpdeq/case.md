@@ -8,7 +8,9 @@ Download the printable files from the [repository releases](https://github.com/c
 
 ## Revision 4 (Current)
 
-The Revision 4 case, [`v4.0.0`](https://github.com/crimpdeq/crimpdeq-case/releases/tag/v4.0.0), measures 89.2 × 64.6 × 27.6 mm. It has flat front, rear, and end walls with 45° chamfers and a carabiner slot through each end. It holds the same 800 mAh 102530 battery and countersunk self-tapping screws as case `v3.2.0`.
+The latest Revision 4 case, [`v4.1.0`](https://github.com/crimpdeq/crimpdeq-case/releases/tag/v4.1.0), measures 87 × 50.5 × 26.3 mm. It holds the same battery and screws as `v4.0.0`, but it takes an SS12F15VG4 slide switch instead of the KCD11 switch, and the screw posts pass through the notches of the load cell. Follow the [`v4.1.0` README](https://github.com/crimpdeq/crimpdeq-case/tree/v4.1.0#print-the-case) for its parts and assembly order.
+
+The rest of this section and the V4 steps in the [assembly guide](./index.md) describe case [`v4.0.0`](https://github.com/crimpdeq/crimpdeq-case/releases/tag/v4.0.0), which measures 89.2 × 64.6 × 27.6 mm. It has flat front, rear, and end walls with 45° chamfers and a carabiner slot through each end. It holds the same 800 mAh 102530 battery and countersunk self-tapping screws as case `v3.2.0`.
 
 - Everything stacks over the load cell. The load cell goes in with its strain-gauge cover facing the floor, on four floor pads, with floor pins in its edge notches. The battery lies flat on its top face, and the PCB sits over the battery, top side up.
 - The PCB rests on two fingers of a floor column, with its USB-C connector in a front-wall opening that is open at the top, so the board drops straight in. A pad in the lid presses the top of the USB-C connector, and a pocket in the front wall leaves room for the plug of the USB-C cable.
