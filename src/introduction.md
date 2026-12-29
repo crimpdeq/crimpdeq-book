@@ -26,7 +26,7 @@ These specs describe the current PCB V4 with its matching case and firmware.
   - 0.05 kg between 0 and 99 kg
   - 0.1 kg between 100 and 150 kg
 - Operating temperature: 0 to 40 C
-- Dimensions: 89.2 x 64.6 x 27.6 mm (case `v4.0.0`)
+- Dimensions: 87 x 50.5 x 26.3 mm (case `v4.1.0`)
 - Uses the [Tindeq Progressor API](https://tindeq.com/progressor_api/)
 
 > ⚠️ **Warning**: Some values depend on the load cell used in this project. If you use a different load cell, those values may change.
