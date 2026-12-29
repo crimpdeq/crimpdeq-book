@@ -17,13 +17,15 @@ Most assembly steps are the same for PCB V1 to V4. The main differences are the 
   - You can salvage one from a [crane scale](https://www.aliexpress.com/item/1005002719645426.html) ([Amazon alternative](https://www.amazon.es/dp/B08133JCM6)) or buy it separately.
 - 3.7 V LiPo battery sized for your case release:
   - Case `v3.1.0` and earlier: [2000 mAh, 10 × 34 × 50 mm](https://www.aliexpress.us/item/3256809404408618.html)
-  - Case `v3.2.0` and `v4.0.0`: 800 mAh 102530, 10 × 25 × 30 mm with its protection board, with both leads leaving one 25 mm end
-- [KCD11 two-terminal switch](https://www.aliexpress.us/item/2255800787248498.html)
+  - Case `v3.2.0` and later: 800 mAh 102530, 10 × 25 × 30 mm with its protection board, with both leads leaving one 25 mm end
+- Switch for your case release:
+  - Case `v4.0.0` and earlier: [KCD11 two-terminal switch](https://www.aliexpress.us/item/2255800787248498.html)
+  - Case `v4.1.0`: SS12F15VG4 slide switch (SPDT, three terminals), with a 19.6 mm flange and a 3 mm knob with 3.2 mm of travel
 - Insulated hookup wire and heat-shrink tubing
-  - The case `v4.0.0` wire routes are sized for 24 AWG silicone wire.
+  - The V4 case wire routes are sized for 24 AWG silicone wire.
 - 4 screws for the lid:
   - Case `v3.1.0` and earlier: M2.5 screws (M2.5×10 for the V3 case)
-  - Case `v3.2.0` and `v4.0.0`: countersunk Phillips self-tapping screws sold as M2.5×10, measuring 2.4 mm across the thread, 4.8 mm across the head and 10.3 mm overall
+  - Case `v3.2.0` and later: countersunk Phillips self-tapping screws sold as M2.5×10, measuring 2.4 mm across the thread, 4.8 mm across the head and 10.3 mm overall
 
 ### Tools
 
@@ -75,7 +77,9 @@ Reference photo of a V3 PCB with the load cell wired to `E-`, `A-`, `A+`, and `E
 
 ### Battery and switch
 
-Before soldering the switch terminals, feed both switch wires from inside the case through the switch opening and slide heat-shrink tubing onto them. Solder the switch outside the case; you will press it into the opening later. Do not attach the switch before feeding the wires through the opening.
+With a KCD11 switch (case `v4.0.0` and earlier), before soldering the switch terminals, feed both switch wires from inside the case through the switch opening and slide heat-shrink tubing onto them. Solder the switch outside the case; you will press it into the opening later. Do not attach the switch before feeding the wires through the opening.
+
+The slide switch of case `v4.1.0` drops into the case from above, so do not feed its wires through the wall. Slide heat-shrink tubing onto the wires and solder them to the switch outside the case.
 
 Leave both battery leads disconnected until instructed to connect them below.
 
@@ -122,6 +126,8 @@ The battery and switch connections are the same as on V3: `battery + → B+`, `b
 
 The V4 pads are plated holes. In the case, every wire reaches its pad from below, so insert each stripped wire from the bottom side, solder it, and trim it flush on the top side. Cut the wires long enough to follow the routes in [Install Everything in the Case](#pcb-v4-1).
 
+The slide switch of case `v4.1.0` has three terminals in a row. Solder the `SW+` and `SW-` wires to the middle terminal and to one end terminal, in either order, and leave the other end terminal empty. Cover both joints with heat-shrink tubing. The end terminal you use goes toward the lid when you install the switch, so that the device is on with the knob up.
+
 ### Check before connecting the battery
 
 With both battery leads still disconnected, use a multimeter in continuity or resistance mode to check that:
@@ -131,7 +137,7 @@ With both battery leads still disconnected, use a multimeter in continuity or re
 - The switch opens and closes its path.
   - On V1, check between the free switch terminal and `B+`.
   - On V2, check between `VBAT` and `SW+`.
-  - On V3 and V4, check between `SW+` and `SW-`.
+  - On V3 and V4, check between `SW+` and `SW-`. The slide switch of case `v4.1.0` must close its path with the knob toward the end terminal you soldered.
 
 Resolve any unexpected short or open connection before proceeding.
 
@@ -184,14 +190,25 @@ The photos below show case `v3.1.0`.
 
 ### PCB V4
 
-In the V4 case, the front wall is the one with the USB-C and switch openings; left and right below are as seen from the front. Install the parts in this order: load cell, switch, battery, PCB. The [case model](./case.md#revision-4-current) shows where each part sits.
+In the V4 case, the front wall is the one with the USB-C and switch openings; left and right below are as seen from the front. Install the parts in this order: load cell, switch, battery, PCB. The [case model](./case.md#revision-4-current) shows where each part sits in case `v4.1.0`.
 
-1. Place the load cell with the white strain-gauge cover facing the floor and its wires toward the front wall. Fit its four edge notches over the floor pins; it rests on four floor pads, with its wires running under it to the front.
-2. Press the KCD11 switch into its opening, right of the USB-C opening. Bend its wires up behind the solder joints.
-3. Lay the battery flat on the top face of the load cell, with the end that its leads leave toward the front wall. If the leads leave off center, turn the battery over so that they leave right of center. Run them right along the front of the battery, through the recess in the PCB support column.
-4. Hold the PCB with the ESP32-C3 module, USB-C connector, and LEDs facing up. Lower it straight down: the USB-C connector drops into the front-wall opening, which is open at the top, and the board rests on the two fingers of the support column, between the front screw posts.
-5. Check that each wire reaches its pad from below along its lane: the load-cell wires left of the support column to `J3`, and the battery leads right of it to `J4`. The switch wires run over the battery beside the board, then forward and down to `SW+` and `SW-`.
+1. Place the load cell with the white strain-gauge cover facing the floor and its wires toward the front wall. It rests on four floor pads, with its wires running under it to the front.
+   - Case `v4.1.0`: lower its four edge notches over the four screw posts.
+   - Case `v4.0.0`: fit its four edge notches over the floor pins.
+2. Install the switch, right of the USB-C opening:
+   - Case `v4.1.0`: bend the wires toward the front screw post beside the switch. Hold the switch upright with its soldered end terminal up and its knob toward the front wall, then lower it from above. The knob goes into the wall slot, and the lower end of the flange goes into the groove behind the wall.
+   - Case `v4.0.0`: press the KCD11 switch into its opening. Bend its wires up behind the solder joints.
+3. Lay the battery flat on the top face of the load cell, with the end that its leads leave toward the front wall. If the leads leave off center, turn the battery over so that they leave right of center. Run them right along the front of the battery to the lane beside the PCB support column; case `v4.0.0` has a recess for them in the column.
+   - Case `v4.1.0`: center the battery between the two rear screw posts, with its rear edge in line with the fronts of the posts. The lid pushes it into its final position.
+4. Hold the PCB with the ESP32-C3 module, USB-C connector, and LEDs facing up. Lower it straight down: the USB-C connector drops into the front-wall opening, which is open at the top, and the board rests on the two fingers of the support column.
+5. Check that each wire reaches its pad from below along its lane: the load-cell wires left of the support column to `J3`, and the battery leads right of it to `J4`. Route the switch wires to `SW+` and `SW-`:
+   - Case `v4.1.0`: run them left, behind the front screw post and in front of the battery.
+   - Case `v4.0.0`: run them over the battery beside the board, then forward and down.
 6. Check that no wire sits on top of the board or the USB-C connector, where the lid presses.
+
+The slide switch in case `v4.1.0`, seen from inside the case. The wires go to the two upper terminals, shown joined by one block; the lower terminal stays empty:
+
+<p style="text-align:center;"><img src="../../assets/case_v4_switch.png" alt="Slide switch behind the front wall of the v4.1.0 case, beside the front screw post" width="75%"></p>
 
 ## 5. Verify the Powered Wiring
 
@@ -201,15 +218,18 @@ With USB still disconnected, use the multimeter in DC voltage mode to confirm th
 - **PCB V2:** place the black probe on `E-`. With the red probe, confirm that `VBAT` always shows battery voltage and `SW+` shows battery voltage only while the switch is on.
 - **PCB V3 and V4:** place the black probe on `B-`. With the red probe, confirm that `B+` always shows battery voltage and `SW-` shows battery voltage only while the switch is on.
 
+On case `v4.1.0`, also check that the switch is on with the knob up, beside the `ON` label.
+
 Turn the switch off before closing the case.
 
 ## 6. Close the Case
 
 1. Place the lid on the main enclosure.
    - On V3 and V4, align the lid's two LED holes over the RGB status LED and the red charging LED.
-   - On case `v4.0.0`, the lip under the lid drops inside the main walls and centers the lid.
+   - On V4, the lip under the lid drops inside the main walls and centers the lid.
+   - On case `v4.1.0`, lower the lid straight down. It must sit flush without force before the screws go in; if it does not, lift it and check the battery, the switch, and the wires.
 2. Fasten it with the 4 screws.
-   - On case `v3.2.0` and `v4.0.0`, the self-tapping screws cut their own thread in the case. Drive them with a hand screwdriver and stop as soon as each head sits flush; on case `v4.0.0`, the countersunk heads snap off under more torque. When refitting a screw, turn it backwards until it drops into its existing thread before tightening it.
+   - On case `v3.2.0` and later, the self-tapping screws cut their own thread in the case. Drive them with a hand screwdriver and stop as soon as each head sits flush; on V4 cases, the countersunk heads snap off under more torque. When refitting a screw, turn it backwards until it drops into its existing thread before tightening it.
 
 <p style="text-align:center;"><img src="../../assets/crimpdeq_v3_side.jpg" alt="V3 case front wall with the USB-C port and power switch" width="45%"></p>
 
