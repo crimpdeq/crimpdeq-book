@@ -41,9 +41,10 @@ This book is a practical guide to understanding Crimpdeq and building your own. 
 
 The [PCB](https://github.com/crimpdeq/crimpdeq-pcb/blob/main/LICENSE) and
 [case](https://github.com/crimpdeq/crimpdeq-case/blob/main/LICENSE) have separate
-hardware licenses. You can build your own for non-commercial personal use,
-teaching or research, including through a paid fabrication service. Selling
-boards, cases, kits or devices requires prior written permission.
+hardware licenses. Check the terms for each revision you use. Section 3 of
+the Crimpdeq Non-Commercial Hardware License 1.0 allows paid fabrication
+for non-commercial personal, educational or research builds. Under that
+license, sales require prior written permission.
 
 The app and firmware code are available under MIT or Apache-2.0.
 The book’s original text, photos and illustrations use [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
