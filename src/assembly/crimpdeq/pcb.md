@@ -2,7 +2,7 @@
 
 The PCB design is maintained in the [`crimpdeq-pcb` repository](https://github.com/crimpdeq/crimpdeq-pcb). Revision 4 is designed with [tscircuit](https://tscircuit.com); Revisions 1 to 3 were designed with KiCad and remain available at their release tags.
 
-The design is derived from the [ESP32-C3-DevKit-RUST-1](https://github.com/esp-rs/esp-rust-board). It removes unused sensors from the original design and keeps the components needed by Crimpdeq.
+The original KiCad design is derived from the [ESP32-C3-DevKit-RUST-1](https://github.com/esp-rs/esp-rust-board). It removes unused sensors from the original design and keeps the components needed by Crimpdeq. See the [PCB credits](https://github.com/crimpdeq/crimpdeq-book/blob/main/NOTICE) and [upstream license](https://github.com/crimpdeq/crimpdeq-book/blob/main/LICENSE-CERN-OHL).
 
 Starting with V2, the PCB, [firmware](../../firmware/index.md), and [case](./case.md) are compatible only within the same major version. For example, PCB V4 requires firmware `v4.x` and case `v4.x`. PCB V1 uses firmware `v0.4.0` and case `v0.4.0`.
 
@@ -66,6 +66,10 @@ The PCB was sponsored by [PCBWay](https://www.pcbway.com/). Working with them wa
 You can find the production files for the current revision in the [latest GitHub release](https://github.com/crimpdeq/crimpdeq-pcb/releases/latest), and its design in the repository. Older revisions are available from the [release archive](https://github.com/crimpdeq/crimpdeq-pcb/releases).
 
 ## How to Manufacture
+
+Check the license for the revision you download. The Crimpdeq hardware license
+allows a fabrication service to make and assemble boards for your own
+non-commercial build. A public project listing may carry separate terms.
 These steps are for Revision 4 ([`v4.0.0`](https://github.com/crimpdeq/crimpdeq-pcb/releases/tag/v4.0.0)). There are two ways to order this PCB:
 
 1. **Using the PCBWay Project page**, if it shows the revision you want to build: it already includes the uploaded production files.
