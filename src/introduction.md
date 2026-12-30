@@ -14,8 +14,8 @@ These specs describe the current PCB V4 with its matching case and firmware.
 - ADS1220 24-bit load-cell ADC
 - Communicates via Bluetooth Low Energy (BLE)
 - Open-source firmware written in Rust
-- Open-source PCB design, viewable online at [tscircuit.crimpdeq.com](https://tscircuit.crimpdeq.com/)
-- Open-source 3D-printable case design
+- Source-available PCB design, viewable online at [tscircuit.crimpdeq.com](https://tscircuit.crimpdeq.com/)
+- Source-available 3D-printable case design
 - Automatic sleep when inactive
 - Compatible with the Tindeq Progressor app ([Android](https://play.google.com/store/apps/details?id=com.progressor) | [iOS](https://apps.apple.com/app/tindeq-progressor/id1380412428))
 - Compatible with the Frez app (formerly ClimbHarder) ([Android](https://play.google.com/store/apps/details?id=com.holdtight.climbharder) | [iOS](https://apps.apple.com/app/climbharder-no-hang-training/id6730120024))
@@ -36,3 +36,18 @@ These specs describe the current PCB V4 with its matching case and firmware.
 This book is a practical guide to understanding Crimpdeq and building your own. It covers assembly, calibration, firmware internals, and the PCB and 3D-printable case design.
 
 > ⚠️ **Note**: If you want to reproduce this project, feel free to reach out by email (sergio.gasquez@gmail.com), [X (formerly Twitter)](https://x.com/Sergio_Gasquez), or [Bluesky](https://bsky.app/profile/sergiogasquez.bsky.social).
+
+## Building and sharing
+
+The [PCB](https://github.com/crimpdeq/crimpdeq-pcb/blob/main/LICENSE) and
+[case](https://github.com/crimpdeq/crimpdeq-case/blob/main/LICENSE) have separate
+hardware licenses. Before placing an order, check the license shipped with
+each revision. Fabricators need prior written permission unless that license
+expressly allows the service. Check the terms separately before selling parts
+or assembled devices.
+
+The app and firmware code are available under MIT or Apache-2.0.
+The book’s original text, photos and illustrations use [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Credit Crimpdeq, identify changes and share adaptations under the same terms.
+See the [license](https://github.com/crimpdeq/crimpdeq-book/blob/main/LICENSE)
+for code examples, schematics and third-party material.
