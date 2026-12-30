@@ -67,10 +67,12 @@ You can find the production files for the current revision in the [latest GitHub
 
 ## How to Manufacture
 
-Check the license for the revision you download. Section 3 of the Crimpdeq
-Non-Commercial Hardware License 1.0 allows paid fabrication for your own
-non-commercial build. Earlier revisions may require written permission.
-A public project listing may carry separate terms.
+The [Revision 4 license](https://github.com/crimpdeq/crimpdeq-pcb/blob/v4.0.0/LICENSE)
+requires prior written permission to offer manufacturing or assembly services.
+Confirm the provider has permission before ordering. For other revisions,
+check the license included with the files. A public project listing may carry
+separate terms.
+
 These steps are for Revision 4 ([`v4.0.0`](https://github.com/crimpdeq/crimpdeq-pcb/releases/tag/v4.0.0)). There are two ways to order this PCB:
 
 1. **Using the PCBWay Project page**, if it shows the revision you want to build: it already includes the uploaded production files.
