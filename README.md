@@ -28,6 +28,7 @@ Pushes to `main` build the book and deploy it to [book.crimpdeq.com](https://boo
 - Build Your Crimpdeq: PCB, 3D-printed case, and prototype assembly
 - Firmware & Flashing: web tools, local setup, and firmware internals
 - Calibration: with the Crimpdeq app or nRF Connect
+- Force tests with the Crimpdeq app
 - Battery and Status LED
 
 ## Contributing

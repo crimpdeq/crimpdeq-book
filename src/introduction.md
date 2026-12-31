@@ -33,7 +33,7 @@ These specs describe the current PCB V4 with its matching case and firmware.
 
 ## Book Contents
 
-This book is a practical guide to understanding Crimpdeq and building your own. It covers assembly, calibration, firmware internals, and the PCB and 3D-printable case design.
+This book is a practical guide to understanding Crimpdeq and building your own. It covers assembly, calibration, force tests, firmware internals, and the PCB and 3D-printable case design.
 
 > ⚠️ **Note**: If you want to reproduce this project, feel free to reach out by email (sergio.gasquez@gmail.com), [X (formerly Twitter)](https://x.com/Sergio_Gasquez), or [Bluesky](https://bsky.app/profile/sergiogasquez.bsky.social).
 
