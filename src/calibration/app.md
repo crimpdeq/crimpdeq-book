@@ -19,7 +19,7 @@
    2. Tap **Scan**, then tap **Connect** next to your device.
    3. Once connected, tap the device status in the app bar to see the battery, voltage, and sample rate. The **Firmware** field shows the Progressor version that the device reports to apps (`2.0.4`), not the Crimpdeq firmware release.
 2. Add calibration points
-   1. Open the **Calibration** tab.
+   1. Open **Device tools** in the app bar menu, then the **Calibration** tab.
    2. For each point:
      - Hang the corresponding load on the device (or leave it empty for zero).
      - Enter the weight value in the app and tap **Add Calibration Point**.
@@ -48,7 +48,7 @@ Loads within 2% of the load range of each other count as one. Start with the lin
 
 - Select a model in the **Calibration Model** card while no measurement is running; the info button explains each model and what it needs. If the stored points do not support it, the device keeps the model in use and the app shows why.
 - When you remove or add a point that leaves the points short of what the model needs, the device stores the points but keeps measuring with the previous calibration, and the app shows that the points are not applied yet.
-- The app shows the **calibrated range**, from the lightest to the heaviest calibration load. Outside it, the device extends the curve straight with the slope at the nearest end. The **Measurements** tab flags readings outside the range as extrapolated.
+- The app shows the **calibrated range**, from the lightest to the heaviest calibration load. Outside it, the device extends the curve straight with the slope at the nearest end. The **Measurements** tab in **Device tools** flags readings outside the range as extrapolated.
 - **Tare** subtracts an attached load, such as a hangboard; the curve stays where it was calibrated. **Set Unloaded Zero**, shown for the quadratic and piecewise models only, is for a device with nothing attached whose zero drifted: it re-anchors the curve at the current unloaded reading. Use it while no measurement is running. A linear reading is the same either way, so Tare is enough for it. The device rejects it when the reading is more than 1 kg from the calibrated zero.
 - Firmware without calibration models offers only the linear model. The Tindeq and Frez apps receive readings converted by the model in use.
 
@@ -66,4 +66,4 @@ Repeat the check after a firmware update, a large temperature change, or a shock
 
 ## Sample Rate
 
-With firmware `v3.x` or newer, the **Measurements** tab lets you choose the sample rate (20 to 1000 SPS) while no measurement is running. The device keeps the rate across reboots, and the Tindeq and Frez apps receive data at that rate.
+With firmware `v3.x` or newer, the **Measurements** tab in **Device tools** lets you choose the sample rate (20 to 1000 SPS) while no measurement is running. The device keeps the rate across reboots, and the Tindeq and Frez apps receive data at that rate.
