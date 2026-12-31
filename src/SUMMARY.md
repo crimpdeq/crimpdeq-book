@@ -13,4 +13,5 @@
 - [Calibration](./calibration/index.md)
   - [Calibrate with Crimpdeq App](./calibration/app.md)
   - [Calibrate with nRF Connect](./calibration/nrf.md)
+- [Force Tests with Crimpdeq App](./force_tests.md)
 - [Battery and Status LED](./battery.md)
